@@ -44,3 +44,4 @@ This will be the target that the nightly feed runner will invoke to unify the in
 ## Code changes needed to support the new article formats
 
 ### TODO
+For the time being, here is example code for the news article format: https://github.com/endlessm/libingester/blob/master/examples/ars.js
