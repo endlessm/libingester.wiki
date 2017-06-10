@@ -17,19 +17,20 @@ _(News)_ Pass an array of names of article authors. If `names` is a string inste
 _(Blog, News)_ Pass the date that the post or article was published. You can pass a `Date` object here. If it is not a `Date` object, then `new Date()` will be called on it, so you can also pass e.g. a timestamp.
 
 ### `set_section(tag: String)`
-_(News)_ 
+_(News)_ Pass in the ID string of a "set" (category, tag). This is not the human-readable string (though it's possible for the two to be identical); the human-readable name of the set is created later in the app builder.
+(Compare `set_tags()` for the blog article format; news articles are usually in one section of the news site at a time. If it turns out we need more tags, we can also add a `set_tags()` method to the news article format.)
 
 ### `set_source(sourceName: String)`
 _(News)_
 
 ### `set_synopsis(text: String)`
-Sets the text that will be shown as the synopsis of a document. (The synopsis is often shown in the UI on "cards" if there is enough space.)
+_(All)_ Sets the text that will be shown as the synopsis of a document. (The synopsis is often shown in the UI on "cards" if there is enough space.)
 
 ### `set_tags(tags: Array of String)`
 _(Blog)_
 
 ### `set_thumbnail(img: ImageAsset)`
-Sets an image asset to be the article's thumbnail. (An image asset is returned e.g. from `libingester.util.download_img()` or `libingester.util.download_image()`.)
+_(All)_ Sets an image asset to be the article's thumbnail. (An image asset is returned e.g. from `libingester.util.download_img()` or `libingester.util.download_image()`.)
 
 ## Converting to handle the nightly feed runner
 Since a nightly feed runner will invoke these and some changes have been made in the API for ease-of-use, we need a few changes on each ingester:
