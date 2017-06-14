@@ -41,7 +41,7 @@ Adding default parameters to the `Hatch` constructor. The first one should allow
 ```diff
  function main() {
 -    const hatch = new libingester.Hatch();
-+    const hatch = new libingester.Hatch('alodita', { argv: process.argv.slice(2) });
++    const hatch = new libingester.Hatch('alodita', 'en', { argv: process.argv.slice(2) });
 ```
 ### - Using https libingester module URI in `package.json`
 We can't use ssh in the nightly feed runner to resolve the libingester as a dependency so this needs to be switched to https in `package.json`:
