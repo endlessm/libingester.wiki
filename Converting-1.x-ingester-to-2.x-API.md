@@ -37,7 +37,7 @@ _(All)_ Sets an image asset to be the article's thumbnail. (An image asset is re
 Since a nightly feed runner will invoke these and some changes have been made in the API for ease-of-use, we need a few changes on each ingester:
 
 ### - `Hatch` default params
-Adding default parameters to the `Hatch` constructor. The first one should allow us to have a properly-named directory when running locally and the second one is to allow libingester to parse any custom CLI arguments from the feed runner (like the target dir, if we need the tgz, etc) when it's running it with `npm start`:
+Adding default parameters to the `Hatch` constructor. The first one should allow us to have a properly-named directory when running locally, second one is the language we will use in xapian, and the third one is to allow libingester to parse any custom CLI arguments from the feed runner (like the target dir, if we need the tgz, etc) when it's running it with `npm start`:
 ```diff
  function main() {
 -    const hatch = new libingester.Hatch();
