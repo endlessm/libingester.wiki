@@ -52,7 +52,7 @@ We can't use ssh in the nightly feed runner to resolve the libingester as a depe
 ```
 
 ### - Adding `npm start` script target to `package.json`
-This will be the target that the nightly feed runner will invoke to unify the ingester interfaces so it needs to be specified in `package.json`. the `--harmony_default_parameters` is so that the code can run with Nodejs v5:
+This will be the target that the nightly feed runner will invoke to unify the ingester interfaces so it needs to be specified in `package.json`:
 ```diff
      "license": "UNLICENSED",
 +    "scripts": {
