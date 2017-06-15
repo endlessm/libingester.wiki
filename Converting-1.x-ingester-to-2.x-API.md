@@ -56,7 +56,7 @@ This will be the target that the nightly feed runner will invoke to unify the in
 ```diff
      "license": "UNLICENSED",
 +    "scripts": {
-+        "start": "node --harmony_default_parameters index.js"
++        "start": "node index.js"
 +    },
      "dependencies": {
 ```
