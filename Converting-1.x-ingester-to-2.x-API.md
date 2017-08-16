@@ -52,11 +52,12 @@ We can't use ssh in the nightly feed runner to resolve the libingester as a depe
 ```
 
 ### - Adding `npm start` script target to `package.json`
-This will be the target that the nightly feed runner will invoke to unify the ingester interfaces so it needs to be specified in `package.json`:
+This will be the target that the nightly feed runner will invoke to unify the ingester interfaces so it needs to be specified in `package.json`. We also specify an easier way to run the previewer (`npm run preview <path>`):
 ```diff
      "license": "UNLICENSED",
 +    "scripts": {
 +        "start": "node index.js"
++        "preview": "node_modules/.bin/hatch-preview"
 +    },
      "dependencies": {
 ```
